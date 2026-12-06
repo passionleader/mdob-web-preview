@@ -86,10 +86,14 @@ export function seed(db) {
       db.prepare('INSERT INTO migrations VALUES (?)').run('legacy-2026-05');
     }
     if (!migrated.get('legacy-public-2026-12')) {
-      const captured = JSON.parse(readFileSync(new URL('./legacy-boards.json', import.meta.url), 'utf8'));
       const travel = JSON.parse(readFileSync(new URL('./legacy-travel.json', import.meta.url), 'utf8'));
-      for (const post of [...captured, ...travel]) insertPost(db, post, true);
+      for (const post of travel) insertPost(db, post, true);
       db.prepare('INSERT INTO migrations VALUES (?)').run('legacy-public-2026-12');
+    }
+    if (!migrated.get('public-legacy-reviews')) {
+      const reviews = JSON.parse(readFileSync(new URL('./legacy-boards.json', import.meta.url), 'utf8'));
+      for (const post of reviews) insertPost(db, post, true);
+      db.prepare('INSERT INTO migrations VALUES (?)').run('public-legacy-reviews');
     }
     if (!migrated.get('legacy-barbecue-photos')) {
       const prefix = 'assets/photos/facilities/bu_04';
