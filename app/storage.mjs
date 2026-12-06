@@ -109,6 +109,22 @@ export function seed(db) {
         .run(new Date().toISOString(), 'facility-1', 'facility');
       db.prepare('INSERT INTO migrations VALUES (?)').run('hide-woodland-shelter');
     }
+    if (!migrated.get('remove-preview-copy')) {
+      db.prepare("UPDATE posts SET removed = 1 WHERE id IN ('preview-notice', 'preview-review')").run();
+      const update = db.prepare('UPDATE posts SET body = ?, updated_at = ? WHERE id = ? AND body = ?');
+      const pages = JSON.parse(readFileSync(new URL('./legacy-pages.json', import.meta.url), 'utf8'));
+      const oldBodies = {
+        "greeting": "배포 테스트 화면입니다.",
+        "barbecue": "테스트 화면에서는 시설 이용을 신청할 수 없습니다.",
+        "house-rules": "테스트 화면에는 실제 요금과 결제 정보가 표시되지 않습니다.",
+        "reservation-guide": "테스트 화면에서는 예약을 받지 않습니다.",
+        "check-in": "입퇴실 안내를 확인하는 테스트 페이지입니다.",
+        "refund": "테스트 화면에서는 결제와 환불이 이루어지지 않습니다."
+      };
+      const now = new Date().toISOString();
+      for (const page of pages) update.run(page.body, now, page.id, oldBodies[page.id]);
+      db.prepare('INSERT INTO migrations VALUES (?)').run('remove-preview-copy');
+    }
     if (!migrated.get('karaoke-haedanghwa-only')) {
       db.prepare('UPDATE posts SET title = ?, updated_at = ? WHERE id = ? AND kind = ? AND title = ?')
         .run('노래방 (해당화 객실 전용)', new Date().toISOString(), 'facility-5', 'facility', '노래방');

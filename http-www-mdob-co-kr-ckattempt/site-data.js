@@ -1,8 +1,8 @@
 window.SITE_DATA = {
-  "reservationUrl": "/guide.html#preview",
-  "phone": "테스트 문의",
-  "officePhone": "테스트 문의",
-  "address": "무의도",
+  "reservationUrl": "https://rsvt.co.kr/new_reservation/index.html?p_id=dream2277",
+  "phone": "010-3274-2277",
+  "officePhone": "032-751-9939",
+  "address": "인천 중구 대무의로 261 해변의꿈",
   "rooms": [
     {
       "slug": "haedanghwa",

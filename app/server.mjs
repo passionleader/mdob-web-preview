@@ -166,7 +166,7 @@ app.get('/privacy', (_req, res) => res.send(simplePage('개인정보 안내', `
   ${turnstile ? '<p>후기 등록 시 자동 입력을 방지하기 위해 Cloudflare Turnstile을 사용합니다. <a class="text-link" href="https://www.cloudflare.com/turnstile-privacy-policy/">Cloudflare의 처리 안내</a></p>' : ''}
   <h2>후기 삭제와 문의</h2>
   <p>글 비밀번호로 상세 페이지에서 후기를 수정하거나 삭제할 수 있습니다.
-  이 사이트는 테스트 환경입니다. 후기에는 실제 연락처나 개인정보를 입력하지 마세요.
+  이 방법으로 처리하기 어려운 후기는 <a class="text-link" href="tel:${legacySite.phone}">펜션 문의 전화</a>로 문의해 주세요.
   이전 백업은 설정된 보관 기간이 지나면 만료됩니다.</p>
   </article></div>`)));
 

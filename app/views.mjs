@@ -199,7 +199,7 @@ export function postPage(post, { canManage = false, message } = {}) {
         <div class="page-hero-content"><h1>${esc(post.title)}</h1></div>
       </section><section class="section room-content">
         <div class="post-actions">${bookingButton(reservation, '실시간 예약')}
-        <a class="button outline" href="/guide.html#preview">테스트 안내</a></div>${body}</section>`,
+        <a class="button outline" href="tel:${legacySite.phone}">전화 문의</a></div>${body}</section>`,
     });
   }
   return simplePage(post.title, body, { description: post.body.slice(0, 150) });
