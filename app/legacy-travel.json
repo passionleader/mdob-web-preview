@@ -1,0 +1,34 @@
+[
+  {
+    "id": "travel-51",
+    "kind": "travel",
+    "title": "무의도 관광",
+    "body": "",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "travel-52",
+    "kind": "travel",
+    "title": "무의도 해변",
+    "body": "",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "travel-53",
+    "kind": "travel",
+    "title": "무의도 산책",
+    "body": "",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "travel-54",
+    "kind": "travel",
+    "title": "무의도 주변 볼거리",
+    "body": "",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  }
+]

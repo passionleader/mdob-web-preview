@@ -1,0 +1,50 @@
+[
+  {
+    "id": "greeting",
+    "kind": "about",
+    "title": "해변의 꿈 소개",
+    "body": "배포 테스트 화면입니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "barbecue",
+    "kind": "rate",
+    "title": "바베큐 이용 안내",
+    "body": "테스트 화면에서는 시설 이용을 신청할 수 없습니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "house-rules",
+    "kind": "rate",
+    "title": "객실 이용 안내",
+    "body": "테스트 화면에는 실제 요금과 결제 정보가 표시되지 않습니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "reservation-guide",
+    "kind": "rate",
+    "title": "예약 안내",
+    "body": "테스트 화면에서는 예약을 받지 않습니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "check-in",
+    "kind": "rate",
+    "title": "입실과 퇴실",
+    "body": "입퇴실 안내를 확인하는 테스트 페이지입니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "refund",
+    "kind": "rate",
+    "title": "취소와 환불",
+    "body": "테스트 화면에서는 결제와 환불이 이루어지지 않습니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  }
+]

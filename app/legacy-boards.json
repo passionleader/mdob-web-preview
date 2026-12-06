@@ -1,0 +1,19 @@
+[
+  {
+    "id": "preview-notice",
+    "kind": "notice",
+    "title": "테스트 사이트 안내",
+    "body": "이 사이트는 배포 테스트용입니다. 실제 예약과 입금은 받지 않습니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "preview-review",
+    "kind": "review",
+    "title": "이용후기 예시",
+    "body": "후기 페이지 배치를 확인하기 위한 예시입니다.",
+    "photos": [],
+    "createdAt": "2026-12-07T00:00:00+09:00",
+    "author": "테스트 손님"
+  }
+]

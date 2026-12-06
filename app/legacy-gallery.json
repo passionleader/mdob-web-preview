@@ -1,0 +1,52 @@
+[
+  {
+    "id": "preview-photo-1",
+    "kind": "gallery",
+    "title": "펜션 정면",
+    "body": "",
+    "photos": [
+      "assets/photos/site/main_1.jpg"
+    ],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "preview-photo-2",
+    "kind": "gallery",
+    "title": "정원",
+    "body": "",
+    "photos": [
+      "assets/photos/site/main_2.jpg"
+    ],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "preview-photo-3",
+    "kind": "gallery",
+    "title": "저녁 바다",
+    "body": "",
+    "photos": [
+      "assets/photos/site/main_33.jpg"
+    ],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "preview-photo-4",
+    "kind": "gallery",
+    "title": "저녁의 펜션",
+    "body": "",
+    "photos": [
+      "assets/photos/site/main_4.jpg"
+    ],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  },
+  {
+    "id": "preview-photo-5",
+    "kind": "gallery",
+    "title": "바다 앞 정원",
+    "body": "",
+    "photos": [
+      "assets/photos/site/main_5.jpg"
+    ],
+    "createdAt": "2026-12-07T00:00:00+09:00"
+  }
+]
