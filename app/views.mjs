@@ -98,11 +98,13 @@ function photoCard(post) {
 }
 
 function textCard(post) {
+  const previewPhoto = post.kind === 'review' ? photos(post)[0] : undefined;
   return `<article class="guide-card post-card">
     <h3><a href="${postUrl(post)}">${esc(post.title)}</a></h3>
     ${post.kind === 'review' && post.author ? `<p class="card-detail">${esc(post.author)} · ${date(post.created_at)}</p>` : ''}
     ${post.kind === 'notice' ? `<p class="card-detail">${date(post.created_at)}</p>` : ''}
     ${post.body ? `<p class="post-preview">${esc(post.body.slice(0, 190))}${post.body.length > 190 ? '…' : ''}</p>` : ''}
+    ${previewPhoto ? `<a class="review-photo-preview" href="${postUrl(post)}" tabindex="-1" aria-hidden="true">${image(previewPhoto, `${post.title} 첨부 사진`)}</a>` : ''}
   </article>`;
 }
 
